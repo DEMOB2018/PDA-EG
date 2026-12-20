@@ -1,9 +1,9 @@
-#PDA-EG: A Probabilistic Decision Architecture for Economic Governance under Uncertainty --> -->
+# PDA-EG: A Probabilistic Decision Architecture for Economic Governance under Uncertainty --> -->
 
 Author: M'Hamed Bokhari (Independent Researcher, Algiers, Algeria)
 ORCID: 0009-0003-3838-8231
 
-##Overview
+## Overview
 
 This repository contains the official Python implementation, processed macroeconomic datasets, and simulation scripts accompanying the research paper:
 Bokhari, M. PDA-EG: A Probabilistic Decision Architecture for Economic Governance under Uncertainty.
@@ -14,7 +14,7 @@ PDA-EG is a modular, five-layer decision-support framework that integrates:
 4. Learning & Adaptation Layer: Model-free adaptive policy learning via Q-Learning (α = 0.1, γ = 0.95, ε = 0.20).
 5. Evaluation & Prospective Layer: Long-term policy robustness and downside-risk evaluation across 10,000 Monte Carlo simulation runs.
 
-##Empirical Case Studies
+## Empirical Case Studies
 
 The framework is validated on annual macroeconomic time series (GDP growth, inflation, public debt, foreign-exchange reserves, exchange rate, external debt, current-account balance, and oil prices) for three resource-dependent economies:
 • Algeria (1997–2023)
