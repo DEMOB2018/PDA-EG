@@ -1,4 +1,4 @@
-# PDA-EG: A Probabilistic Decision Architecture for Economic Governance under Uncertainty --> -->
+# PDA-EG: A Probabilistic Decision Architecture for Economic Governance under Uncertainty 
 
 Author: M'Hamed Bokhari (Independent Researcher, Algiers, Algeria)
 ORCID: 0009-0003-3838-8231
